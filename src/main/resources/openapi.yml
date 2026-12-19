@@ -7,7 +7,7 @@ info:
     url: https://www.apache.org/licenses/LICENSE-2.0
   version: '1.0'
 servers:
-  - url: http://localhost:9966/petclinic/api
+  - url: /api
 tags:
   - name: oops
     description: Endpoint which always returns an error.
@@ -104,7 +104,7 @@ paths:
       parameters:
         - name: lastName
           in: query
-          description: Last name.
+          description: Last name (leading and trailing whitespace is ignored).
           required: false
           schema:
             type: string
@@ -1907,7 +1907,7 @@ components:
           description: Full URL that originated the error response.
           type: string
           format: uri
-          example: 'http://localhost:9966/petclinic/api/owner'
+          example: 'http://localhost:9966/api/owner'
           readOnly: true
         title:
           title: Title

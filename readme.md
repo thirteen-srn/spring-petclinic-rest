@@ -1,5 +1,7 @@
 # REST version of Spring PetClinic Sample Application (spring-framework-petclinic extension)
 
+Training branch: run locally on port 9966, or use `aios.yaml` to build the executable JAR and deploy service `petclinic-api` on AIOS port 8080 (health `/health`). The independent React client lives in the `petclinic-react-web` repository.
+
 [![Java Build Status](https://github.com/spring-petclinic/spring-petclinic-rest/actions/workflows/maven-build-master.yml/badge.svg)](https://github.com/spring-petclinic/spring-petclinic-rest/actions/workflows/maven-build-master.yml)
 [![Docker Build Status](https://github.com/spring-petclinic/spring-petclinic-rest/actions/workflows/docker-build.yml/badge.svg)](https://github.com/spring-petclinic/spring-petclinic-rest/actions/workflows/docker-build.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=spring-petclinic_spring-petclinic-rest&metric=alert_status)](https://sonarcloud.io/dashboard?id=spring-petclinic_spring-petclinic-rest)
@@ -30,18 +32,18 @@ cd spring-petclinic-rest
 docker run -p 9966:9966 springcommunity/spring-petclinic-rest
 ```
 
-You can then access petclinic here: [http://localhost:9966/petclinic/](http://localhost:9966/petclinic/)
+You can then access petclinic here: [http://localhost:9966/](http://localhost:9966/)
 
 There is an actuator health check route as well:
-* [http://localhost:9966/petclinic/actuator/health](http://localhost:9966/petclinic/actuator/health)
+* [http://localhost:9966/health](http://localhost:9966/health)
 
 ## 📖 OpenAPI REST API Documentation
 This project provides a RESTful API for managing a veterinary clinic's **owners, pets, veterinarians, visits, and specialties**.
 
 ### **Access Swagger UI**
-Swagger UI is available at: [http://localhost:9966/petclinic/swagger-ui.html](http://localhost:9966/petclinic/swagger-ui.html).
+Swagger UI is available at: [http://localhost:9966/swagger-ui.html](http://localhost:9966/swagger-ui.html).
 
-API documentation (OAS 3.1) is accessible at: [http://localhost:9966/petclinic/v3/api-docs](http://localhost:9966/petclinic/v3/api-docs).
+API documentation (OAS 3.1) is accessible at: [http://localhost:9966/v3/api-docs](http://localhost:9966/v3/api-docs).
 
 
 ## 📌 API Endpoints Overview
@@ -137,7 +139,7 @@ For more details, see the [Spring Boot documentation](https://docs.spring.io/spr
    mvn spring-boot:run
    ```
 2. **Open H2 Console in your browser:**
-   - **URL**: http://localhost:9966/petclinic/h2-console
+   - **URL**: http://localhost:9966/h2-console
    - **JDBC URL**: `jdbc:h2:mem:petclinic`
    - **Username**: `sa`
    - **Password**: _(leave blank)_
