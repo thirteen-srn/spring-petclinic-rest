@@ -75,7 +75,7 @@ public class OwnerRestControllerV1 implements OwnersApi {
     public ResponseEntity<List<OwnerDto>> listOwners(String lastName) {
         Collection<Owner> owners;
         if (lastName != null) {
-            owners = this.clinicService.findOwnerByLastName(lastName);
+            owners = this.clinicService.findOwnerByLastName(lastName.trim());
         } else {
             owners = this.clinicService.findAllOwners();
         }
